@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axiom Dashboard</title>
+  <link rel="stylesheet" href="base.css" />
+</head>
+<body>
+  <div style="display: flex; min-height: 100vh;">
+    <!-- Sidebar -->
+    <aside style="width: 250px; background: var(--bg-dark); padding: 1.5rem;">
+      <h2 style="color: var(--text-primary); margin-bottom: 2rem;">Menu</h2>
+      <a href="#" class="btn" style="display: block; margin-bottom: 1rem;">Dashboard</a>
+      <a href="#" class="btn" style="display: block;">Settings</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main style="flex: 1; padding: 2rem;">
+      <!-- Tabs -->
+      <div style="margin-bottom: 1.5rem;">
+        <button class="btn">Overview</button>
+        <button class="btn">Analytics</button>
+        <button class="btn">Reports</button>
+      </div>
+
+      <!-- Cards -->
+      <div class="card">
+        <h2>System Status</h2>
+        <p>All services are running normally.</p>
+      </div>
+
+      <div class="card">
+        <h2>Usage Metrics</h2>
+        <p>Bandwidth: 68% used<br/>CPU: 43% usage</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
